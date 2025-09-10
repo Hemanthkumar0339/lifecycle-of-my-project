@@ -1,0 +1,74 @@
+<?xml version="1.0" ?>
+<mxfile host="app.diagrams.net" modified="2025-09-10T10:00:00.000Z" agent="python-script" etag="12345" version="20.0.0" type="device">
+  <diagram id="driver-alert-flowchart" name="Driver Alert System">
+    <mxGraphModel dx="1000" dy="600" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="2" value="Start / Initialize Monitoring" style="rounded=0;fillColor=#00AA00;fontColor=#FFFFFF" vertex="1" parent="1">
+          <mxGeometry x="240" y="40" width="160" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="3" value="Monitor Driver's Condition" style="rounded=0;fillColor=#00AEEF;fontColor=#FFFFFF" vertex="1" parent="1">
+          <mxGeometry x="240" y="140" width="160" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="4" value="Is Driver Sleeping?" style="rhombus;fillColor=#AA00FF;fontColor=#FFFFFF" vertex="1" parent="1">
+          <mxGeometry x="240" y="240" width="160" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="5" value="Trigger Alarm" style="rounded=0;fillColor=#FF9900;fontColor=#FFFFFF" vertex="1" parent="1">
+          <mxGeometry x="80" y="360" width="160" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="6" value="Notify Driver" style="rounded=0;fillColor=#FF9900;fontColor=#FFFFFF" vertex="1" parent="1">
+          <mxGeometry x="80" y="460" width="160" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="7" value="Is Driver Awake Now?" style="rhombus;fillColor=#AA00FF;fontColor=#FFFFFF" vertex="1" parent="1">
+          <mxGeometry x="240" y="560" width="160" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="8" value="Resume Monitoring" style="ellipse;fillColor=#00AA00;fontColor=#FFFFFF" vertex="1" parent="1">
+          <mxGeometry x="240" y="680" width="160" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="9" value="Continue Monitoring" style="rounded=0;fillColor=#00AEEF;fontColor=#FFFFFF" vertex="1" parent="1">
+          <mxGeometry x="400" y="240" width="160" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="10" value="Repeat Alarm" style="rounded=0;fillColor=#FF9900;fontColor=#FFFFFF" vertex="1" parent="1">
+          <mxGeometry x="80" y="660" width="160" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="11" value="End or Continue Monitoring" style="rounded=0;fillColor=#996633;fontColor=#FFFFFF" vertex="1" parent="1">
+          <mxGeometry x="240" y="800" width="160" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="12" edge="1" source="2" target="3" value="" style="edgeStyle=orthogonalEdgeStyle" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="13" edge="1" source="3" target="4" value="" style="edgeStyle=orthogonalEdgeStyle" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="14" edge="1" source="4" target="5" value="Yes" style="edgeStyle=orthogonalEdgeStyle" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="15" edge="1" source="4" target="9" value="No" style="edgeStyle=orthogonalEdgeStyle" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="16" edge="1" source="5" target="6" value="" style="edgeStyle=orthogonalEdgeStyle" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="17" edge="1" source="6" target="7" value="" style="edgeStyle=orthogonalEdgeStyle" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="18" edge="1" source="7" target="8" value="Yes" style="edgeStyle=orthogonalEdgeStyle" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="19" edge="1" source="7" target="10" value="No" style="edgeStyle=orthogonalEdgeStyle" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="20" edge="1" source="8" target="11" value="" style="edgeStyle=orthogonalEdgeStyle" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="21" edge="1" source="9" target="3" value="" style="edgeStyle=orthogonalEdgeStyle" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="22" edge="1" source="10" target="6" value="" style="edgeStyle=orthogonalEdgeStyle" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
